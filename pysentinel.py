@@ -10,7 +10,7 @@ import time
 from collections import defaultdict
 from datetime import datetime
 
-os.system("")  # Windows terminal मध्ये ANSI colors सक्षम करण्यासाठी
+os.system("")
 
 
 class Colors:
@@ -262,7 +262,6 @@ def main():
     else:
         user_input = input("Enter folder path to scan (press Enter for current): ")
 
-    # Windows मध्ये path quotes सह paste झाला तर ते काढतो
     user_input = user_input.strip().strip('"').strip("'")
     target_path = user_input if user_input else "."
 
@@ -315,7 +314,6 @@ def main():
     else:
         trend_text = "First recorded scan"
 
-    # Dashboard header
     print("\n" + "=" * 70)
     print(
         f"{Colors.BOLD}{Colors.CYAN}"
@@ -329,7 +327,6 @@ def main():
     print(f"   Timestamp: {timestamp} | Scan Speed: {elapsed_ms:.1f} ms")
     print("=" * 70)
 
-    # [1] Disk health
     print(
         f"\n[1] DISK HEALTH STATUS : "
         f"{status_color}{Colors.BOLD}[{health_status}]{Colors.RESET}"
@@ -341,9 +338,10 @@ def main():
         f"Free: {free_gb:.2f} GB ({free_pct:.1f}%)"
     )
 
-    # [2] Directory audit
     print(f"\n[2] DIRECTORY AUDIT ({target_path})")
-    print(f"    Total Size      : {Colors.BOLD}{human_size(folder_bytes)}{Colors.RESET}")
+    print(
+        f"    Total Size      : {Colors.BOLD}{human_size(folder_bytes)}{Colors.RESET}"
+    )
     print(f"    Trend Check     : {trend_text}")
     print(
         f"    Structure       : {audit['total_files']} files "
@@ -364,7 +362,6 @@ def main():
             "protected or inaccessible files safely skipped"
         )
 
-    # [3] Storage by extension
     print("\n[3] STORAGE BY FILE EXTENSION (Top 5 by Size)")
 
     if not audit["top_extensions"]:
@@ -379,7 +376,6 @@ def main():
                 f"({percentage:.1f}%)"
             )
 
-    # [4] Largest files
     print(f"\n[4] TOP {args.top} LARGEST FILES")
 
     if not audit["top_files"]:
@@ -391,11 +387,14 @@ def main():
 
     print("=" * 70)
 
-    # Save reports once per scan
     try:
         save_reports(timestamp, target_path, free_pct, health_status, sys_info, audit)
-        print(f"\n{Colors.GREEN}[OK] Appended summary to 'health_log.txt'{Colors.RESET}")
-        print(f"{Colors.GREEN}[OK] Exported audit to 'last_snapshot.json'{Colors.RESET}")
+        print(
+            f"\n{Colors.GREEN}[OK] Appended summary to 'health_log.txt'{Colors.RESET}"
+        )
+        print(
+            f"{Colors.GREEN}[OK] Exported audit to 'last_snapshot.json'{Colors.RESET}"
+        )
     except OSError as error:
         print(f"{Colors.RED}[ERROR] Could not save reports: {error}{Colors.RESET}")
 

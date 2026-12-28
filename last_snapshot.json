@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-28 23:15:57",
+    "timestamp": "2026-12-28 23:30:18",
     "system": {
         "hostname": "LAPTOP-U80ESFPP",
         "os": "Windows 11",
@@ -9,12 +9,12 @@
     "target_path": "D:\\PySentinel",
     "health_status": "HEALTHY",
     "free_disk_percent": 72.02,
-    "folder_size_bytes": 84929,
-    "folder_size_human": "82.94 KB",
-    "total_files": 15,
-    "total_dirs": 7,
-    "duplicate_sets": 0,
-    "wasted_bytes": 0,
+    "folder_size_bytes": 140381,
+    "folder_size_human": "137.09 KB",
+    "total_files": 56,
+    "total_dirs": 38,
+    "duplicate_sets": 1,
+    "wasted_bytes": 41,
     "largest_files": [
         {
             "size": "18.85 KB",
@@ -33,8 +33,8 @@
             "path": "D:\\PySentinel\\pysentinel.py"
         },
         {
-            "size": "4.90 KB",
-            "path": "D:\\PySentinel\\pysentinel_reports\\last_snapshot.json"
+            "size": "10.39 KB",
+            "path": "D:\\PySentinel\\.git\\objects\\f6\\0efa5dd2a983d505c8fb8f298013e9a8e31d16"
         }
     ]
 }
