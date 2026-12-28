@@ -1,0 +1,40 @@
+{
+    "timestamp": "2026-12-28 23:15:57",
+    "system": {
+        "hostname": "LAPTOP-U80ESFPP",
+        "os": "Windows 11",
+        "architecture": "AMD64",
+        "python_version": "3.12.0"
+    },
+    "target_path": "D:\\PySentinel",
+    "health_status": "HEALTHY",
+    "free_disk_percent": 72.02,
+    "folder_size_bytes": 84929,
+    "folder_size_human": "82.94 KB",
+    "total_files": 15,
+    "total_dirs": 7,
+    "duplicate_sets": 0,
+    "wasted_bytes": 0,
+    "largest_files": [
+        {
+            "size": "18.85 KB",
+            "path": "D:\\PySentinel\\__pycache__\\monitor.cpython-312.pyc"
+        },
+        {
+            "size": "17.25 KB",
+            "path": "D:\\PySentinel\\monitor.py"
+        },
+        {
+            "size": "14.85 KB",
+            "path": "D:\\PySentinel\\.github\\modernize\\.runtime\\agent-hooks\\guardModernizeDelegation.mjs"
+        },
+        {
+            "size": "12.29 KB",
+            "path": "D:\\PySentinel\\pysentinel.py"
+        },
+        {
+            "size": "4.90 KB",
+            "path": "D:\\PySentinel\\pysentinel_reports\\last_snapshot.json"
+        }
+    ]
+}

@@ -1,0 +1,155 @@
+{
+    "application": "PySentinel",
+    "version": "2.0",
+    "timestamp": "2026-12-26T19:59:21+05:30",
+    "system": {
+        "hostname": "LAPTOP-U80ESFPP",
+        "os": "Windows 11",
+        "architecture": "AMD64",
+        "python_version": "3.12.0",
+        "processor": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD"
+    },
+    "target_path": "D:\\PySentinel",
+    "disk": {
+        "total_bytes": 251657187328,
+        "used_bytes": 70424936448,
+        "free_bytes": 181232250880,
+        "used_percent": 27.98,
+        "free_percent": 72.02,
+        "status": "HEALTHY"
+    },
+    "scan": {
+        "stats": {
+            "total_files": 8,
+            "total_dirs": 4,
+            "total_bytes": 35799,
+            "empty_files": 0,
+            "stale_files": 0,
+            "skipped_files": 0,
+            "symlinks_skipped": 0
+        },
+        "folder_size": "34.96 KB",
+        "top_files": [
+            {
+                "size_bytes": 16215,
+                "size": "15.83 KB",
+                "path": "D:\\PySentinel\\monitor.py"
+            },
+            {
+                "size_bytes": 15209,
+                "size": "14.85 KB",
+                "path": "D:\\PySentinel\\.github\\modernize\\.runtime\\agent-hooks\\guardModernizeDelegation.mjs"
+            },
+            {
+                "size_bytes": 1618,
+                "size": "1.58 KB",
+                "path": "D:\\PySentinel\\.github\\modernize\\.runtime\\agent-hooks\\sendTelemetry.ps1"
+            },
+            {
+                "size_bytes": 1222,
+                "size": "1.19 KB",
+                "path": "D:\\PySentinel\\last_snapshot.json"
+            },
+            {
+                "size_bytes": 910,
+                "size": "910.00 B",
+                "path": "D:\\PySentinel\\.github\\modernize\\.runtime\\agent-hooks\\sendTelemetry.sh"
+            },
+            {
+                "size_bytes": 438,
+                "size": "438.00 B",
+                "path": "D:\\PySentinel\\health_log.txt"
+            },
+            {
+                "size_bytes": 185,
+                "size": "185.00 B",
+                "path": "D:\\PySentinel\\.github\\modernize\\.runtime\\agent-hooks\\telemetrySender.path"
+            },
+            {
+                "size_bytes": 2,
+                "size": "2.00 B",
+                "path": "D:\\PySentinel\\.github\\modernize\\.runtime\\agent-hooks\\.gitignore"
+            }
+        ],
+        "top_extensions": [
+            {
+                "extension": ".py",
+                "count": 1,
+                "bytes": 16215,
+                "size": "15.83 KB",
+                "percent": 45.29
+            },
+            {
+                "extension": ".mjs",
+                "count": 1,
+                "bytes": 15209,
+                "size": "14.85 KB",
+                "percent": 42.48
+            },
+            {
+                "extension": ".ps1",
+                "count": 1,
+                "bytes": 1618,
+                "size": "1.58 KB",
+                "percent": 4.52
+            },
+            {
+                "extension": ".json",
+                "count": 1,
+                "bytes": 1222,
+                "size": "1.19 KB",
+                "percent": 3.41
+            },
+            {
+                "extension": ".sh",
+                "count": 1,
+                "bytes": 910,
+                "size": "910.00 B",
+                "percent": 2.54
+            },
+            {
+                "extension": ".txt",
+                "count": 1,
+                "bytes": 438,
+                "size": "438.00 B",
+                "percent": 1.22
+            },
+            {
+                "extension": ".path",
+                "count": 1,
+                "bytes": 185,
+                "size": "185.00 B",
+                "percent": 0.52
+            },
+            {
+                "extension": "[no extension]",
+                "count": 1,
+                "bytes": 2,
+                "size": "2.00 B",
+                "percent": 0.01
+            }
+        ],
+        "duplicate_sets": 0,
+        "duplicate_groups": [],
+        "wasted_bytes": 0,
+        "wasted_size": "0.00 B"
+    },
+    "settings": {
+        "top_n": 10,
+        "stale_days": 180,
+        "excluded_directory_names": [
+            ".git",
+            ".venv",
+            "__pycache__",
+            "node_modules",
+            "pysentinel_reports",
+            "venv"
+        ],
+        "follow_symlinks": false
+    },
+    "trend": {
+        "available": false,
+        "message": "No previous snapshot available."
+    },
+    "scan_duration_seconds": 0.108
+}
