@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-28 23:30:18",
+    "timestamp": "2026-12-28 23:48:35",
     "system": {
         "hostname": "LAPTOP-U80ESFPP",
         "os": "Windows 11",
@@ -9,10 +9,10 @@
     "target_path": "D:\\PySentinel",
     "health_status": "HEALTHY",
     "free_disk_percent": 72.02,
-    "folder_size_bytes": 140381,
-    "folder_size_human": "137.09 KB",
-    "total_files": 56,
-    "total_dirs": 38,
+    "folder_size_bytes": 131033,
+    "folder_size_human": "127.96 KB",
+    "total_files": 64,
+    "total_dirs": 44,
     "duplicate_sets": 1,
     "wasted_bytes": 41,
     "largest_files": [
@@ -21,20 +21,20 @@
             "path": "D:\\PySentinel\\__pycache__\\monitor.cpython-312.pyc"
         },
         {
-            "size": "17.25 KB",
-            "path": "D:\\PySentinel\\monitor.py"
-        },
-        {
             "size": "14.85 KB",
             "path": "D:\\PySentinel\\.github\\modernize\\.runtime\\agent-hooks\\guardModernizeDelegation.mjs"
         },
         {
-            "size": "12.29 KB",
+            "size": "12.00 KB",
             "path": "D:\\PySentinel\\pysentinel.py"
         },
         {
             "size": "10.39 KB",
             "path": "D:\\PySentinel\\.git\\objects\\f6\\0efa5dd2a983d505c8fb8f298013e9a8e31d16"
+        },
+        {
+            "size": "5.36 KB",
+            "path": "D:\\PySentinel\\.git\\objects\\b0\\76f077412c13fd15af8abac40950e45a5cc06e"
         }
     ]
 }
