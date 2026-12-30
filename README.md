@@ -25,10 +25,48 @@ A zero-dependency Python command-line utility built strictly using the Python St
    python pysentinel.py --path "C:\Users\YourName\Downloads" --top 5 --stale 180
    ```
 
+## Sample Output
+PS D:\PySentinel> py pysentinel.py --path "D:\PySentinel"                                                                                            
+
+======================================================================
+   PYSENTINEL v1.2 - ENTERPRISE SYSTEM & STORAGE AUDIT
+   Host: LAPTOP-U80ESFPP (Windows 11) | Python 3.12.0
+   Timestamp: 2026-12-30 22:35:21 | Scan Speed: 168.8 ms
+======================================================================
+
+[1] DISK HEALTH STATUS : [HEALTHY]
+    Usage : [#######---------------------] 28.0% Used
+    Total : 234.37 GB | Used: 65.59 GB | Free: 168.79 GB (72.0%)
+
+[2] DIRECTORY AUDIT (D:\PySentinel)
+    Total Size      : 133.60 KB
+    Trend Check     : Size Delta: 5.64 KB | Free Disk Delta: -0.00% (vs 2026-12-28 23:48:35)
+    Structure       : 75 files across 50 subfolders
+    Duplicate Audit : 1 duplicate group(s) (41.00 B reclaimable)
+    Cleanup Hints   : 0 empty files (0 B) | 0 stale files (>180 days)
+
+[3] STORAGE BY FILE EXTENSION (Top 5 by Size)
+    [no ext]       : 46    file(s) | 39.37 KB   (29.5%)
+    .sample        : 14    file(s) | 25.22 KB   (18.9%)
+    .pyc           : 1     file(s) | 18.85 KB   (14.1%)
+    .json          : 5     file(s) | 15.97 KB   (12.0%)
+    .mjs           : 1     file(s) | 14.85 KB   (11.1%)
+
+[4] TOP 5 LARGEST FILES
+    1. 18.85 KB   -> __pycache__\monitor.cpython-312.pyc
+    2. 14.85 KB   -> .github\modernize\.runtime\agent-hooks\guardModernizeDelegation.mjs
+    3. 12.00 KB   -> pysentinel.py
+    4. 10.39 KB   -> .git\objects\f6\0efa5dd2a983d505c8fb8f298013e9a8e31d16
+    5. 5.36 KB    -> .git\objects\b0\76f077412c13fd15af8abac40950e45a5cc06e
+======================================================================
+
+[OK] Appended summary to 'health_log.txt'
+[OK] Exported audit to 'last_snapshot.json'
+
 ## Internship
 
-This project was built during the remote [Python internship](https://www.skill-me-intern.in/internships/python?utm_source=github&utm_medium=readme&utm_campaign=project_readme) at [SkillMe](https://www.skill-me-intern.in/?utm_source=github&utm_medium=readme). Each weekly milestone was reviewed and approved by the SkillMe team.
+This project was built during the remote [Python internship](https://skill-me-intern.in) at [SkillMe](https://skill-me-intern.in). Each weekly milestone was reviewed and approved by the SkillMe team.
 
-[![SkillMe Python internship](https://img.shields.io/static/v1?label=SkillMe&message=Python%20internship&color=4f46e5)](https://www.skill-me-intern.in/portfolio.html?student_id=4030)
+[![SkillMe Python internship](https://shields.io)](https://skill-me-intern.in)
 
-Verified Proof of Work: https://www.skill-me-intern.in/portfolio.html?student_id=4030
+Verified Proof of Work: https://skill-me-intern.in
