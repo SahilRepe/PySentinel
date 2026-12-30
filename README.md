@@ -26,42 +26,50 @@ A zero-dependency Python command-line utility built strictly using the Python St
    ```
 
 ## Sample Output
-PS D:\PySentinel> py pysentinel.py --path "D:\PySentinel"                                                                                            
+```text
+Enter folder path to scan (press Enter for current): C:\Users\Sahil\Downloads
 
-======================================================================
-   PYSENTINEL v1.2 - ENTERPRISE SYSTEM & STORAGE AUDIT
-   Host: LAPTOP-U80ESFPP (Windows 11) | Python 3.12.0
-   Timestamp: 2026-12-30 22:35:21 | Scan Speed: 168.8 ms
-======================================================================
+========================================================================
+  PYSENTINEL v1.3  |  System & Storage Audit
+  Host: LAPTOP-DEV01 (Windows 11)  |  Python 3.12.0
+  2026-12-29 19:39:36  |  Scan time: 145.2 ms
+========================================================================
 
-[1] DISK HEALTH STATUS : [HEALTHY]
-    Usage : [#######---------------------] 28.0% Used
-    Total : 234.37 GB | Used: 65.59 GB | Free: 168.79 GB (72.0%)
+  [1] DISK HEALTH
+  --------------------------------------------------------------------
+    Status           : [HEALTHY]
+    Usage            : [███████████████████░░░░░░░░░░░] 62.6% Used
+    Capacity         : Total 240.49 GB | Used 150.65 GB | Free 89.84 GB (37.4%)
 
-[2] DIRECTORY AUDIT (D:\PySentinel)
-    Total Size      : 133.60 KB
-    Trend Check     : Size Delta: 5.64 KB | Free Disk Delta: -0.00% (vs 2026-12-28 23:48:35)
-    Structure       : 75 files across 50 subfolders
-    Duplicate Audit : 1 duplicate group(s) (41.00 B reclaimable)
-    Cleanup Hints   : 0 empty files (0 B) | 0 stale files (>180 days)
+  [2] DIRECTORY AUDIT  C:\Users\Sahil\Downloads
+  --------------------------------------------------------------------
+    Total size       : 5.75 GB
+    Trend            : First recorded scan for this folder
+    Structure        : 2012 files across 331 subfolders
+    Duplicates       : 736 group(s) | 15.40 MB reclaimable
+    Cleanup hints    : 74 empty file(s) | 131 stale file(s) (>180 days)
 
-[3] STORAGE BY FILE EXTENSION (Top 5 by Size)
-    [no ext]       : 46    file(s) | 39.37 KB   (29.5%)
-    .sample        : 14    file(s) | 25.22 KB   (18.9%)
-    .pyc           : 1     file(s) | 18.85 KB   (14.1%)
-    .json          : 5     file(s) | 15.97 KB   (12.0%)
-    .mjs           : 1     file(s) | 14.85 KB   (11.1%)
+  [3] STORAGE BY FILE EXTENSION (Top 5)
+  --------------------------------------------------------------------
+    .iso         [████████████████░░░░]  77.8%      1 file(s)       4.47 GB
+    .exe         [███░░░░░░░░░░░░░░░░░]  15.1%      3 file(s)     888.65 MB
+    .txt         [░░░░░░░░░░░░░░░░░░░░]   2.3%      5 file(s)     133.45 MB
+    .pdf         [░░░░░░░░░░░░░░░░░░░░]   0.9%     78 file(s)      55.90 MB
+    [no ext]     [░░░░░░░░░░░░░░░░░░░░]   0.8%    266 file(s)      49.95 MB
 
-[4] TOP 5 LARGEST FILES
-    1. 18.85 KB   -> __pycache__\monitor.cpython-312.pyc
-    2. 14.85 KB   -> .github\modernize\.runtime\agent-hooks\guardModernizeDelegation.mjs
-    3. 12.00 KB   -> pysentinel.py
-    4. 10.39 KB   -> .git\objects\f6\0efa5dd2a983d505c8fb8f298013e9a8e31d16
-    5. 5.36 KB    -> .git\objects\b0\76f077412c13fd15af8abac40950e45a5cc06e
-======================================================================
+  [4] TOP 5 LARGEST FILES
+  --------------------------------------------------------------------
+    1.      4.47 GB  ubuntu-24.04-desktop-amd64.iso
+    2.    513.91 MB  NetBeans-Installer.exe
+    3.    367.83 MB  Python-Setup-3.12.exe
+    4.    133.44 MB  dataset_archive.txt
+    5.     37.89 MB  Python_Handwritten_Notes.pdf
 
-[OK] Appended summary to 'health_log.txt'
-[OK] Exported audit to 'last_snapshot.json'
+========================================================================
+  [OK] Appended summary to 'health_log.txt'
+  [OK] Exported audit to 'last_snapshot.json'
+========================================================================
+```
 
 ## Internship
 
